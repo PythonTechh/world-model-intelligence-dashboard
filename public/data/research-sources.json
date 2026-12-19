@@ -79,6 +79,12 @@
       "contributes": "Structured definitions, model records, research papers, benchmarks, a model leaderboard and a release timeline for AI world models across robotics, model-based RL, simulation and embodied AI.",
       "url": "https://world-models.io/en",
       "interpretation": "Research and model context rather than company or funding data; useful for cross-checking the technical claims behind companies' modelled systems."
+    },
+    {
+      "name": "Hugging Face Spaces — world models",
+      "contributes": "Hosted interactive demos and community spaces for world and foundation models - a live catalog of deployed world-model experiments and research releases.",
+      "url": "https://huggingface.co/spaces?q=world+model",
+      "interpretation": "Utility catalog for discovering running world-model demos rather than a curated company dataset; useful for trying systems before reviewing the vendor."
     }
   ],
   "methodology_notes": [
