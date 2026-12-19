@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+
+# next.js
+.next/
+.next-dev/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# production
+/build
+
+# environment files (base path config is set in CI, never commit local overrides)
+.env
+.env*.local
+
+# misc
+.DS_Store
+Thumbs.db
+*.pem
+npm-debug.log*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor
+.vscode/
+.idea/

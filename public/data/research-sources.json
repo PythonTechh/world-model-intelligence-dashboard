@@ -1,0 +1,143 @@
+{
+  "dataset": "world_models_company_landscape",
+  "generated_at": "2026-12-18",
+  "source_workbook": "world_models_company_landscape_with_founding_years.xlsx",
+  "record_count": 129,
+  "relevance_tiers": [
+    {
+      "tier": "Core",
+      "definition": "Companies whose primary positioning is world models, spatial foundation models or interactive world simulation."
+    },
+    {
+      "tier": "Core / emerging",
+      "definition": "Potential direct world-model builders; verify current product and company status."
+    },
+    {
+      "tier": "Adjacent",
+      "definition": "Companies whose products provide relevant capabilities, data, simulation, spatial representation, robotics or autonomy, but are not necessarily general world-model builders."
+    },
+    {
+      "tier": "Unverified",
+      "definition": "Names or claims from the earlier draft that need primary-source verification before use."
+    },
+    {
+      "tier": "Established / public / acquired",
+      "definition": "Included for ecosystem context, not classified as independent startups."
+    }
+  ],
+  "external_sources": [
+    {
+      "name": "Presspool — World Model Companies (updated Dec 14, 2026)",
+      "contributes": "Narrow list of 12 companies whose main product is a world model; useful benchmark for the Core tier.",
+      "url": "https://presspool.ai/niches/world-models",
+      "interpretation": "Company claims cross-checked against company sites and independent sources, per publisher."
+    },
+    {
+      "name": "VC Maps — World Models (updated Nov 28, 2026)",
+      "contributes": "Broad 85-company map across world simulation, 3D generation, spatial mapping, physics-aware models, video, robotics, NeRF and game engines.",
+      "url": "https://vcmaps.com/maps/world-models",
+      "interpretation": "Includes public, acquired, subsidiary and defunct companies; broad ecosystem, not 85 independent startups."
+    },
+    {
+      "name": "Empirical World Models Survey",
+      "contributes": "Additional research and funding context for world-model companies.",
+      "url": "https://empirical.world/survey/landscape/",
+      "interpretation": "Funding figures are reported estimates; validate with primary announcements."
+    },
+    {
+      "name": "Aperture Tracker — World Models & Spatial Intelligence",
+      "contributes": "Additional company and funding coverage, including companies not in the initial list.",
+      "url": "https://www.aperturetracker.com/sectors/ai-models-and-research/world-models-and-spatial-intelligence",
+      "interpretation": "Useful for discovering omissions; company classifications can differ."
+    },
+    {
+      "name": "Completion pass — 2026-12-17",
+      "contributes": "Replaced blank/None placeholders with explicit disclosure/verification notes. Added clickable discovery searches for LinkedIn company profiles, research/GitHub and careers; these are search links, not verified direct profile URLs.",
+      "url": "https://www.google.com/search",
+      "interpretation": "Unknown founders, founding dates, funding and valuations remain marked as not publicly disclosed / not verified rather than guessed. Technical fields are left as explicit research gaps where primary-source evidence was not available."
+    },
+    {
+      "name": "Presspool — World Model Companies (updated Dec 14, 2026)",
+      "contributes": "Narrow list of direct world-model companies and descriptions.",
+      "url": "https://presspool.ai/niches/world-models",
+      "interpretation": "Use as a cross-check; definitions are narrower than the adjacent ecosystem in this workbook."
+    },
+    {
+      "name": "VC Maps — World Models (updated Nov 28, 2026)",
+      "contributes": "Broad market map across world simulation, spatial intelligence, video, robotics and simulation.",
+      "url": "https://vcmaps.com/maps/world-models",
+      "interpretation": "Broad discovery source; includes public, acquired, subsidiary and adjacent companies."
+    },
+    {
+      "name": "Empirical World Models Survey",
+      "contributes": "Company and funding context for world-model companies.",
+      "url": "https://empirical.world/survey/landscape/",
+      "interpretation": "Funding and valuation figures should be checked against primary announcements."
+    },
+    {
+      "name": "World Models Knowledge Hub (world-models.io)",
+      "contributes": "Structured definitions, model records, research papers, benchmarks, a model leaderboard and a release timeline for AI world models across robotics, model-based RL, simulation and embodied AI.",
+      "url": "https://world-models.io/en",
+      "interpretation": "Research and model context rather than company or funding data; useful for cross-checking the technical claims behind companies' modelled systems."
+    }
+  ],
+  "methodology_notes": [
+    {
+      "name": "Workbook methodology",
+      "contributes": "The workbook consolidates the companies named in the previous landscape response, removes exact duplicates and adds a broad set of company-research fields.",
+      "url": null,
+      "interpretation": "This is a research starting point, not a fully verified investment database. Check company status, URLs, funding, founders and product claims before outreach or investment use."
+    },
+    {
+      "name": "Relevance tiers",
+      "contributes": "Core = directly positioned as a world-model builder; Adjacent = relevant enabling company or application; Unverified = company identity/product/domain needs checking.",
+      "url": null,
+      "interpretation": "Established, public, acquired and open-source entries are retained for ecosystem context and flagged in notes."
+    },
+    {
+      "name": "Opportunity field",
+      "contributes": "A directional hypothesis about where the company's technology could create value.",
+      "url": null,
+      "interpretation": "Not a company-stated strategy, investment recommendation or validated market-size estimate."
+    },
+    {
+      "name": "LinkedIn URL verification",
+      "contributes": "98 company rows now contain direct LinkedIn company About URLs verified through public LinkedIn-indexed results. {len(unverified)} rows are explicitly marked as not verified; no generic LinkedIn search URLs or guessed slugs were inserted.",
+      "url": null,
+      "interpretation": null
+    },
+    {
+      "name": "Founding year methodology",
+      "contributes": "Founding years are best-effort public-history values. Where the company is a product, model, spin-out, rebrand, or subsidiary of a larger parent, the year is labeled accordingly in the Founded / Founding Year Notes columns. 'Not publicly confirmed' means no sufficiently reliable year was identified; it is intentionally not guessed. Values should be treated as a research starting point, not legal incorporation dates.",
+      "url": null,
+      "interpretation": null
+    }
+  ],
+  "field_dictionary": [
+    "ID",
+    "Company",
+    "HQ / Geography",
+    "Primary Area",
+    "What They Are Building",
+    "Potential Opportunity / Why It Matters",
+    "Website",
+    "Relevance Tier",
+    "Verification / Status Notes",
+    "Company LinkedIn",
+    "Founders",
+    "Founded",
+    "Funding / Investors",
+    "Latest Valuation",
+    "Key Products / Models",
+    "Technical Approach",
+    "Input Modalities",
+    "Output / Representation",
+    "Target Markets",
+    "Research / GitHub",
+    "Hiring / Careers",
+    "Last Verified",
+    "Confidence",
+    "Founding Year Notes"
+  ],
+  "disclaimer": "This is a research starting point, not a fully verified investment database. Company status, URLs, funding and other attributes must be checked against primary sources."
+}

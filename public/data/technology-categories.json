@@ -1,0 +1,861 @@
+{
+  "dataset": "world_models_company_landscape",
+  "generated_at": "2026-12-18",
+  "source_workbook": "world_models_company_landscape_with_founding_years.xlsx",
+  "record_count": 129,
+  "taxonomy_note": "Categories are assigned by deterministic keyword rules over each company's original 'Primary Area' and 'What They Are Building' text, then reviewed: companies without world-model positioning never sit in the core-world-models category. The original primary area is always preserved on the company record, and every record carries a world_model_focus flag with its reasoning.",
+  "world_model_company_count": 20,
+  "world_model_company_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    37,
+    73,
+    108,
+    109,
+    119,
+    120,
+    121,
+    122
+  ],
+  "categories": [
+    {
+      "id": "robotics-embodied",
+      "name": "Robotics & Embodied AI",
+      "description": "Robot foundation models, humanoids, manipulation, drones and embodied learning grounded in world models.",
+      "company_count": 29,
+      "company_ids": [
+        32,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        63,
+        94,
+        95,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        111,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "tier_counts": {
+        "Adjacent": 27,
+        "Unverified": 2
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "core-world-models",
+      "name": "Core World Models & Spatial Intelligence",
+      "description": "Companies whose primary positioning is a general world model, spatial intelligence or interactive world simulation.",
+      "company_count": 20,
+      "company_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        37,
+        73,
+        108,
+        109,
+        119,
+        120,
+        121,
+        122
+      ],
+      "tier_counts": {
+        "Adjacent": 1,
+        "Core": 13,
+        "Established / Public / Acquired": 4,
+        "Unverified": 2
+      },
+      "world_model_company_count": 20
+    },
+    {
+      "id": "3d-generation-assets",
+      "name": "3D Generation & Assets",
+      "description": "Generative 3D models, asset creation, reconstruction and scene capture (NeRF, Gaussian splatting, photogrammetry).",
+      "company_count": 19,
+      "company_ids": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        23,
+        25,
+        36,
+        39,
+        40,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        80
+      ],
+      "tier_counts": {
+        "Adjacent": 18,
+        "Unverified": 1
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "autonomous-vehicles",
+      "name": "Autonomous Vehicles & Driving",
+      "description": "Autonomous driving, trucking and advanced driver assistance built on predictive world modelling.",
+      "company_count": 14,
+      "company_ids": [
+        33,
+        35,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "tier_counts": {
+        "Adjacent": 14
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "video-media",
+      "name": "Generative Video, VFX & Media Production",
+      "description": "Video generation, VFX, virtual production and media synthesis models conditioned on physical or world-consistent dynamics.",
+      "company_count": 13,
+      "company_ids": [
+        13,
+        21,
+        22,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        70
+      ],
+      "tier_counts": {
+        "Adjacent": 13
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "simulation-engines",
+      "name": "Simulation, Engines & Physics",
+      "description": "Simulation platforms, real-time engines, physics solvers and distributed compute for synthetic worlds.",
+      "company_count": 11,
+      "company_ids": [
+        26,
+        34,
+        62,
+        71,
+        72,
+        74,
+        76,
+        77,
+        78,
+        79,
+        81
+      ],
+      "tier_counts": {
+        "Adjacent": 10,
+        "Unverified": 1
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "inference-providers",
+      "name": "World Model & Foundation Model Inference Providers",
+      "description": "Inference platforms, model APIs and hosting providers that serve world models and foundation models to developers.",
+      "company_count": 7,
+      "company_ids": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "tier_counts": {
+        "Adjacent": 7
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "defense-security",
+      "name": "Defense, Security & Aerospace",
+      "description": "Defense, national security and aerospace applications of simulation and autonomy.",
+      "company_count": 5,
+      "company_ids": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "tier_counts": {
+        "Adjacent": 5
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "mapping-geospatial",
+      "name": "Mapping, Geospatial & Location",
+      "description": "Spatial mapping, geospatial data, HD maps, navigation and location intelligence.",
+      "company_count": 5,
+      "company_ids": [
+        24,
+        27,
+        28,
+        29,
+        31
+      ],
+      "tier_counts": {
+        "Adjacent": 5
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "other-cross-industry",
+      "name": "Other & Cross-Industry AI",
+      "description": "Companies whose recorded primary area does not match a taxonomy rule; review manually.",
+      "company_count": 4,
+      "company_ids": [
+        30,
+        38,
+        110,
+        118
+      ],
+      "tier_counts": {
+        "Adjacent": 4
+      },
+      "world_model_company_count": 0
+    },
+    {
+      "id": "industrial-infrastructure",
+      "name": "Industrial, Energy & Infrastructure AI",
+      "description": "Vertical physical-AI applications for manufacturing, energy networks, construction, agriculture and critical infrastructure.",
+      "company_count": 2,
+      "company_ids": [
+        75,
+        112
+      ],
+      "tier_counts": {
+        "Adjacent": 2
+      },
+      "world_model_company_count": 0
+    }
+  ],
+  "primary_areas": [
+    {
+      "area": "Humanoid robotics",
+      "company_count": 6,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Autonomous trucking",
+      "company_count": 4,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Autonomous driving",
+      "company_count": 3,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Generative video",
+      "company_count": 3,
+      "category_id": "video-media"
+    },
+    {
+      "area": "Robot foundation models",
+      "company_count": 3,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "AI 3D asset generation",
+      "company_count": 2,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Distributed simulation",
+      "company_count": 2,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "Real-time 3D engine",
+      "company_count": 2,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "2D-to-3D asset conversion",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "3D / video generation and reconstruction",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "3D capture / reconstruction",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "3D foundation models / asset generation",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "3D geospatial infrastructure",
+      "company_count": 1,
+      "category_id": "mapping-geospatial"
+    },
+    {
+      "area": "3D motion / animation",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "3D reconstruction",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "3D scanning",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "3D scanning / reconstruction",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "AI / VFX scene integration",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "AI data infrastructure",
+      "company_count": 1,
+      "category_id": "industrial-infrastructure"
+    },
+    {
+      "area": "AI environment creation",
+      "company_count": 1,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "AI-powered warehouse orchestration / robotics",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Autonomous aerial systems",
+      "company_count": 1,
+      "category_id": "defense-security"
+    },
+    {
+      "area": "Autonomous aircraft",
+      "company_count": 1,
+      "category_id": "defense-security"
+    },
+    {
+      "area": "Autonomous defense systems",
+      "company_count": 1,
+      "category_id": "defense-security"
+    },
+    {
+      "area": "Autonomous delivery drones",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Autonomous driving foundation models",
+      "company_count": 1,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Autonomous drones",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Autonomous freight",
+      "company_count": 1,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Autonomous maritime systems",
+      "company_count": 1,
+      "category_id": "defense-security"
+    },
+    {
+      "area": "Autonomous mobile robots / industrial autonomy",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Autonomous mobility",
+      "company_count": 1,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Autonomous robotaxis",
+      "company_count": 1,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Autonomous robotics foundation models",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Autonomous shuttles",
+      "company_count": 1,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Autonomous trucking / simulation",
+      "company_count": 1,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Autonomous vehicles",
+      "company_count": 1,
+      "category_id": "autonomous-vehicles"
+    },
+    {
+      "area": "Autonomy simulation infrastructure",
+      "company_count": 1,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "Causal / physics-oriented AI",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Cognitive robotics",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Core world model / spatial intelligence",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Defense AI / autonomy",
+      "company_count": 1,
+      "category_id": "defense-security"
+    },
+    {
+      "area": "Drone autonomy software",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Frontier foundation models / open LLM research",
+      "company_count": 1,
+      "category_id": "other-cross-industry"
+    },
+    {
+      "area": "Game engine",
+      "company_count": 1,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "Game simulation agents",
+      "company_count": 1,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "Gaussian Splatting / 3D reconstruction",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "General-purpose embodied AI",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "General-purpose robot intelligence",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Generative 3D assets",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Generative 3D modeling",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Generative foundation models",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "Generative interactive 3D worlds",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Generative model inference cloud",
+      "company_count": 1,
+      "category_id": "inference-providers"
+    },
+    {
+      "area": "Generative simulation / multimodal world simulation",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Generative video / general world models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Generative video world simulators (Sora)",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Generative virtual production environments",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "Geospatial / visual positioning",
+      "company_count": 1,
+      "category_id": "mapping-geospatial"
+    },
+    {
+      "area": "Humanoid / general robotics",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Image-to-3D reconstruction",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Industrial computer vision / physical AI",
+      "company_count": 1,
+      "category_id": "industrial-infrastructure"
+    },
+    {
+      "area": "Industrial robotics",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Infrastructure / network world models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Interactive world models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Interactive world models (Genie)",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Latent predictive world models / JEPA",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Mapping / location intelligence",
+      "company_count": 1,
+      "category_id": "mapping-geospatial"
+    },
+    {
+      "area": "Model API hosting (video, image, 3D generation)",
+      "company_count": 1,
+      "category_id": "inference-providers"
+    },
+    {
+      "area": "Model inference infrastructure",
+      "company_count": 1,
+      "category_id": "inference-providers"
+    },
+    {
+      "area": "Motion capture / animation",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "Multimodal / video generation",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "Multimodal foundation models",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "Neural rendering research framework",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Open foundation model inference cloud",
+      "company_count": 1,
+      "category_id": "inference-providers"
+    },
+    {
+      "area": "Open model hub for foundation and world models",
+      "company_count": 1,
+      "category_id": "inference-providers"
+    },
+    {
+      "area": "Photogrammetry",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Physical AI / robotics foundation models",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Physical AI / simulation platform",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Physical AI / spatial-temporal intelligence",
+      "company_count": 1,
+      "category_id": "other-cross-industry"
+    },
+    {
+      "area": "Physical-world multimodal intelligence",
+      "company_count": 1,
+      "category_id": "other-cross-industry"
+    },
+    {
+      "area": "Physics-based industrial models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Procedural / AI 3D asset generation",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Production inference for foundation models",
+      "company_count": 1,
+      "category_id": "inference-providers"
+    },
+    {
+      "area": "Real-time interactive world generation",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Real-time world model inference infrastructure",
+      "company_count": 1,
+      "category_id": "inference-providers"
+    },
+    {
+      "area": "Reality capture / construction intelligence",
+      "company_count": 1,
+      "category_id": "mapping-geospatial"
+    },
+    {
+      "area": "Road infrastructure intelligence",
+      "company_count": 1,
+      "category_id": "mapping-geospatial"
+    },
+    {
+      "area": "Robot vision / AI models for industrial manipulation",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Robotic vision / object-agnostic manipulation",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Robotics / AI-enabled manipulation",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Robotics / drone world models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Robotics / embodied AI",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Robotics / physical AI",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Robotics simulation",
+      "company_count": 1,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "Robotics simulation / world models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Robotics world models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Simulation infrastructure",
+      "company_count": 1,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "Spatial / sensory AI",
+      "company_count": 1,
+      "category_id": "other-cross-industry"
+    },
+    {
+      "area": "Spatial digital twins",
+      "company_count": 1,
+      "category_id": "simulation-engines"
+    },
+    {
+      "area": "Spatial foundation models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Spatial-temporal intelligence / action models",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "Synthetic data",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Synthetic data / autonomy simulation",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Synthetic data / simulation",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Synthetic human data",
+      "company_count": 1,
+      "category_id": "3d-generation-assets"
+    },
+    {
+      "area": "Video understanding",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "Volumetric capture",
+      "company_count": 1,
+      "category_id": "video-media"
+    },
+    {
+      "area": "Warehouse robotics",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Warehouse robotics / industrial automation",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "Warehouse robotics AI",
+      "company_count": 1,
+      "category_id": "robotics-embodied"
+    },
+    {
+      "area": "World and human action models (WHAM)",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    },
+    {
+      "area": "World models (V-JEPA) / physical-world understanding",
+      "company_count": 1,
+      "category_id": "core-world-models"
+    }
+  ]
+}
