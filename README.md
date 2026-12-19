@@ -48,8 +48,7 @@ or duplicated dataset in the code.
 
 ```
 ├── .github/workflows/deploy.yml     # Pages build & deploy workflow
-├── dataset/                         # Source Excel workbook (committed)
-├── scripts/import_workbook.py       # Reproducible Excel → JSON importer
+├── scripts/import_workbook.py       # Reproducible Excel → JSON importer (workbook kept locally, not committed)
 ├── public/data/                     # Generated JSON datasets (committed)
 ├── src/
 │   ├── app/                         # App Router shell (single-page dashboard)
@@ -71,12 +70,12 @@ The dashboard loads `/data/*.json` from `public/` at runtime; no additional serv
 
 ## Updating the Excel dataset
 
-The source workbook lives at `dataset/world_models_company_landscape_with_founding_years.xlsx`.
-To update the data:
+The source `.xlsx` workbook is **not committed** to this repository — keep your local copy
+anywhere you like (the JSON datasets in `public/data/` are committed, so the site works
+without it). To update the data:
 
-1. Replace that file with a new workbook version (keep the same column structure, or adjust
-   `COLS` in the importer if columns change).
-2. Regenerate the JSON (next section) and commit both the workbook and the regenerated JSON.
+1. Run the importer against your local workbook (next section).
+2. Review the regenerated JSON and commit only the changed files in `public/data/`.
 
 The importer preserves the workbook's original classifications, confidence ratings, source URLs and
 research text verbatim. Companies or resources you track beyond the workbook (like ifm.ai or
@@ -90,10 +89,11 @@ and placeholders remain visible in the UI as "not documented".
 
 ```bash
 pip install openpyxl
-npm run import:data
-# or explicitly:
-python scripts/import_workbook.py dataset/world_models_company_landscape_with_founding_years.xlsx
+python scripts/import_workbook.py path/to/world_models_company_landscape_with_founding_years.xlsx
 ```
+
+(`npm run import:data` expects the workbook at the importer's default location — pass the
+path explicitly if you keep it elsewhere.)
 
 This regenerates:
 

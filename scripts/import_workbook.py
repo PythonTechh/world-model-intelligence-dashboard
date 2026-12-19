@@ -1483,6 +1483,12 @@ def write_json(path: Path, payload: dict) -> None:
 def main() -> None:
     workbook_path = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_WORKBOOK
     if not workbook_path.exists():
+        if len(sys.argv) <= 1:
+            sys.exit(
+                "No workbook found. The source .xlsx is not kept in this repository -\n"
+                "pass its local path, e.g.:\n"
+                "  python scripts/import_workbook.py path/to/world_models_company_landscape_with_founding_years.xlsx"
+            )
         sys.exit(f"Workbook not found: {workbook_path}")
 
     wb = openpyxl.load_workbook(workbook_path, data_only=True)

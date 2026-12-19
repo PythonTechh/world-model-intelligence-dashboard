@@ -129,20 +129,20 @@ export default function WorldModelDemo() {
                 type="button"
                 onClick={() => handleTileClick(col, row)}
                 aria-label={`Tile ${col + 1},${row + 1}${water ? " (water — impassable)" : ""}`}
-                className={`aspect-square rounded-[4px] border transition-colors duration-200 ${
+                className={`aspect-square rounded-[4px] border transition-colors duration-200 wm-tile ${
                   water
-                    ? "border-sky-500/20 bg-sky-500/10"
+                    ? "wm-water border-sky-500/20 bg-sky-500/10"
                     : isTarget
-                      ? "border-white/30 bg-white/10"
+                      ? "wm-target border-white/30 bg-white/10"
                       : planned
-                        ? "border-indigo-400/40 bg-indigo-500/15"
-                        : "border-white/5 bg-white/[0.03] hover:bg-white/10"
+                        ? "wm-planned border-indigo-400/40 bg-indigo-500/15"
+                        : "wm-tile border-white/5 bg-white/[0.03] hover:bg-white/10"
                 }`}
               >
                 {water && <span className="block h-1 w-1 rounded-full bg-sky-400/60 mx-auto" />}
                 {trailIdx != null && (
                   <span
-                    className="mx-auto block h-1.5 w-1.5 rounded-full bg-indigo-400"
+                    className="mx-auto block h-1.5 w-1.5 rounded-full bg-indigo-400 wm-trail"
                     style={{ opacity: 0.15 + 0.6 * (trailIdx / (trail.length || 1)) }}
                   />
                 )}
@@ -154,7 +154,7 @@ export default function WorldModelDemo() {
         {/* agent */}
         <span
           aria-hidden
-          className="pointer-events-none absolute h-[calc(8%-6px)] w-[calc(7.15%-6px)] rounded-md border border-indigo-400 bg-indigo-500/40 shadow-[0_0_14px_rgba(99,102,241,0.45)] transition-all duration-150 ease-linear"
+          className="pointer-events-none absolute h-[calc(8%-6px)] w-[calc(7.15%-6px)] rounded-md border border-indigo-400 bg-indigo-500/40 wm-agent shadow-[0_0_14px_rgba(99,102,241,0.45)] transition-all duration-150 ease-linear"
           style={{
             left: `${((agent.col + 0.5) / COLS) * 100}%`,
             top: `${((agent.row + 0.5) / ROWS) * 100}%`,

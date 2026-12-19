@@ -74,11 +74,6 @@ export default function AboutView() {
             is the missing piece for machines that operate in the physical world, and the foundation
             for simulations rich enough to train, test and entertain inside.
           </p>
-          <p className="mt-6 text-xs text-zinc-600">
-            This dashboard tracks the companies building that capability — from frontier labs to
-            application startups — across 129 records with tiers, evidence confidence, technology
-            categories and geography.
-          </p>
         </div>
         <WorldModelDemo />
       </section>

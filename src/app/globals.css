@@ -26,10 +26,19 @@ html.light {
   --color-zinc-900: #f1f1f3;
   --color-zinc-950: #f7f7f8;
   --color-white: #141416;
-  --color-amber-300: #b45309;
+  --color-amber-200: #92400e;
+  --color-amber-300: #92400e;
+  --color-amber-500: #d97706;
+  --color-emerald-200: #047857;
   --color-emerald-300: #047857;
+  --color-rose-100: #9f1239;
+  --color-rose-200: #be123c;
   --color-rose-300: #be123c;
+  --color-rose-400: #e11d48;
+  --color-rose-500: #e11d48;
+  --color-sky-200: #075985;
   --color-sky-300: #0369a1;
+  --color-sky-400: #075985;
   --color-indigo-400: #4f46e5;
 }
 
@@ -65,4 +74,40 @@ body {
 .recharts-wrapper:focus,
 .recharts-surface:focus {
   outline: none;
+}
+
+/* Interactive world-model demo: darker strokes so the diagram reads well in
+   light mode (fills/borders there would otherwise be too faint). */
+html.light .wm-tile {
+  border-color: rgb(0 0 0 / 0.16);
+  background: rgb(0 0 0 / 0.035);
+}
+
+html.light .wm-tile:hover {
+  background: rgb(0 0 0 / 0.08);
+}
+
+html.light .wm-water {
+  border-color: rgb(3 105 161 / 0.4);
+  background: rgb(3 105 161 / 0.09);
+}
+
+html.light .wm-planned {
+  border-color: rgb(79 70 229 / 0.55);
+  background: rgb(79 70 229 / 0.14);
+}
+
+html.light .wm-target {
+  border-color: rgb(24 24 27 / 0.5);
+  background: rgb(24 24 27 / 0.1);
+}
+
+html.light .wm-agent {
+  border-color: #4f46e5;
+  background: rgb(79 70 229 / 0.35);
+  box-shadow: 0 0 14px rgb(79 70 229 / 0.35);
+}
+
+html.light .wm-trail {
+  background: #4f46e5;
 }
