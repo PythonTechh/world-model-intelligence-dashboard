@@ -89,10 +89,8 @@ and placeholders remain visible in the UI as "not documented".
 
 ```bash
 pip install openpyxl
-python scripts/import_workbook.py dataset/world_models_company_landscape_with_founding_years.xlsx
+python scripts/import_workbook.py "C:/path/to/world_models_company_landscape_with_founding_years.xlsx"
 ```
-
-(`npm run import:data` expects the workbook at the importer's default location —.)
 
 This regenerates:
 
