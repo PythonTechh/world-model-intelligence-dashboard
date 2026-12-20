@@ -171,13 +171,6 @@ export default function AboutView() {
               founding data, links, technical depth and disclosed funding.
             </p>
           </div>
-          <div className="rounded-lg border border-white/5 bg-zinc-900/30 p-4">
-            <p className="text-sm font-medium text-zinc-100">Your private scouting</p>
-            <p className="mt-1 text-xs leading-relaxed text-zinc-500">
-              Watchlists and notes live only in your browser. Export them as JSON to move between
-              devices; nothing is uploaded anywhere.
-            </p>
-          </div>
         </div>
         <div className="mt-6 flex flex-wrap gap-2">
           <button
