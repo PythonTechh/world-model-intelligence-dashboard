@@ -42,7 +42,7 @@ export default function MethodologyView() {
 
   return (
     <div className="space-y-6">
-      <Panel title="Source dataset" subtitle={sources.source_workbook}>
+      <Panel title="Source dataset">
         <div className="grid gap-4 text-xs leading-relaxed text-zinc-400 sm:grid-cols-3">
           <div>
             <p className="mb-1 text-xs uppercase tracking-wider text-zinc-500">Records</p>
