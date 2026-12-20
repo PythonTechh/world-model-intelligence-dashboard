@@ -107,56 +107,11 @@ export default function MethodologyView() {
         </div>
       </Panel>
 
-      {sources.methodology_notes.length > 0 && (
-        <Panel title="Methodology notes" subtitle="Compilation decisions recorded with the dataset">
-        <div className="space-y-2">
-          {sources.methodology_notes.map((note, index) => (
-            <div
-              key={`${note.name}-${index}`}
-              className="rounded-lg border border-zinc-800 bg-zinc-900/70 px-4 py-3"
-            >
-                <p className="text-sm font-medium text-zinc-100">{note.name}</p>
-                {note.contributes && <p className="mt-1 text-xs leading-relaxed text-zinc-400">{note.contributes}</p>}
-                {note.interpretation && <p className="mt-1 text-xs italic text-zinc-500">{note.interpretation}</p>}
-              </div>
-            ))}
-          </div>
-        </Panel>
-      )}
-
-      <Panel title="Hosting & privacy model" subtitle="What this static deployment can and cannot do">
-        <div className="space-y-3 text-xs leading-relaxed text-zinc-400">
-          <p>
-            <strong className="text-zinc-200">Static by design.</strong> This dashboard is exported
-            as static files and served from GitHub Pages. There is no backend, no database, no
-            authentication server and no server-side rendering. All aggregation, filtering and chart
-            computation runs in your browser from the JSON files under <code className="rounded bg-zinc-800 px-1">/data/</code>.
-          </p>
-          <p>
-            <strong className="text-zinc-200">Browser-local persistence.</strong> Watchlists, notes
-            and preferences use your browser's localStorage. They are private to this device and this
-            browser profile. Clearing site data removes them; nothing syncs automatically.
-          </p>
-          <p>
-            <strong className="text-zinc-200">No fake accounts.</strong> There is deliberately no
-            sign-in, no multi-user sharing and no cloud sync. Use export/import to move annotations
-            between devices manually.
-          </p>
-          <p>
-            <strong className="text-zinc-200">Backend-ready data layer.</strong> All data access
-            goes through a single provider that reads the static JSON files. A future API or database
-            can replace that provider without touching the views.
-          </p>
-        </div>
-        <div className="mt-4">
-          <LocalDataNotice />
-        </div>
-      </Panel>
-
       <Panel
         title="Watchlists, notes & backup"
         subtitle="Star companies in the database, keep notes on profiles — and back it all up here"
       >
+        <LocalDataNotice />
         <div className="flex flex-wrap items-center gap-3">
           <button
             type="button"
